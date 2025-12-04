@@ -1,0 +1,44 @@
+# ==================== COPY THIS FILE ====================
+# Copy this file to terraform.tfvars and customize the values
+# cp terraform.tfvars.example terraform.tfvars
+# ========================================================
+
+# Application name (lowercase, no spaces)
+app_name = "salesapp"
+
+# Azure region for most resources
+location = "eastus"
+
+# Azure region for OpenAI service (must support Azure OpenAI)
+openai_location = "eastus"
+
+# Resource group name
+resource_group_name = "sales-dashboard-rg"
+
+# Microsoft Fabric configuration
+# REQUIRED: Replace with your Fabric Kusto endpoint
+fabric_endpoint  = "https://your-fabric-endpoint.kusto.windows.net"
+fabric_database  = "SalesDB"
+
+# Azure OpenAI model configuration
+openai_model_name            = "gpt-4o"
+openai_model_version         = "2024-08-06"
+openai_model_deployment_name = "gpt-4o"
+openai_capacity              = 10
+openai_api_version           = "2024-02-15-preview"
+
+# Optional: Create Key Vault to store secrets securely
+create_key_vault = true
+
+# Optional: Automatically create .env file with credentials
+create_env_file = true
+
+# Application port (for .env file)
+container_port = 3001
+
+# Tags to apply to all resources
+tags = {
+  Environment = "Development"
+  ManagedBy   = "Terraform"
+  Project     = "S-Kaupat Sales Dashboard"
+}
