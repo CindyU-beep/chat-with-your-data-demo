@@ -34,7 +34,7 @@
         "helmet": "^8.1.0",
         "lucide-react": "^0.484.0",
         "openai": "^5.12.2",
-        "react": "^19.0.0",
+        "react": "^19.2.1",
         "react-dom": "^19.0.0",
         "react-error-boundary": "^6.0.0",
         "react-markdown": "^10.1.0",
@@ -46,7 +46,7 @@
     "devDependencies": {
         "@eslint/js": "^9.21.0",
         "@tailwindcss/postcss": "^4.1.8",
-        "@types/react": "^19.0.10",
+        "@types/react": "^19.2.7",
         "@types/react-dom": "^19.0.4",
         "@vitejs/plugin-react-swc": "^3.10.1",
         "eslint": "^9.28.0",
